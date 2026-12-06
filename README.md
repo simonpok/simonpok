@@ -14,7 +14,7 @@
 
 ### 🧭 Executive Overview
 
-- 🏛️ **Growth & Systems Architecture:** Serving as **CMO** with deep technical ownership across **[Core Walkers](https://corewalkers.com)** and our flagship in-house Vedic astrology platform, **[AstroParasar](https://astroparasar.com)**—bridging executive marketing strategy with hands-on systems engineering.
+- 🏛️ **Growth & Systems Architecture:** Serving as **CMO** with deep technical ownership across **[Core Walkers](https://corewalkers.com)** and our flagship in-house Vedic astrology platform, **[Astro Parasar](https://astroparasar.com)**—bridging executive marketing strategy with hands-on systems engineering.
 - ⚙️ **Revenue-Driven Engineering:** Designing and shipping internal tools, automated sales pipelines, and high-converting web infrastructure that directly power customer acquisition and operations.
 - 🤖 **Autonomous Workflows:** Building production **AI Agents** and multi-step orchestration systems using **n8n** and modern LLM APIs.
 - 🪷 **Philosophy:** Merging precision software engineering with timeless eastern wisdom.
