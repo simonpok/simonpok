@@ -47,10 +47,10 @@
 
 ---
 
-### 🌌 Milestones & Trophies
+### 🌌 Engineering Momentum
 
 <div align="center">
 
-[![trophy](https://github-profile-trophy.vercel.app/?username=simonpok&theme=onedark&no-frame=true&no-bg=true&margin-w=12&row=1&column=6)](https://github.com/simonpok)
+![Contribution Snake](https://raw.githubusercontent.com/simonpok/simonpok/output/github-contribution-grid-snake-dark.svg)
 
 </div>
