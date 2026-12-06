@@ -16,4 +16,41 @@
 
 - 🏛️ **Strategy Meets Execution:** I lead marketing as **CMO** at **[Core Walkers](https://corewalkers.com)** and our in-house Vedic astrology platform, **[AstroParasar](https://astroparasar.com)**. Instead of keeping strategy separate from execution, I design the sales and marketing playbooks and then build the underlying software systems to run them.
 - ⚙️ **Growth Systems & Automation:** I develop internal web tools, custom workflows, and **AI agents** using **n8n** and modern LLM APIs so our marketing and sales operations scale cleanly without manual bottlenecks.
-- 🪷 **Guiding Philosophy
+- 🪷 **Guiding Philosophy:** I believe good technology should feel clear, intentional, and grounded in timeless wisdom.
+
+> **तत्त्वमसि (Tat Tvam Asi):** *"You are That."*  
+> *Your innermost self (Atman) is one and the same with the infinite, universal reality (Brahman).*
+
+---
+
+### ⚡ Core Stack & Automation
+
+**AI & Workflow Orchestration**  
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
+![AI Agents](https://img.shields.io/badge/AI_Agents-1E293B?style=for-the-badge&logo=openai&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST_APIs-0284C7?style=for-the-badge&logo=fastapi&logoColor=white)
+
+**Web, Backend & Databases**  
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+
+**Languages & Frontend**  
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+
+---
+
+### 🌌 Engineering Momentum
+
+<div align="center">
+
+[![Simon's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=simonpok&bg_color=0d1117&color=a78bfa&line=8b5cf6&point=f4d421&area=true&hide_border=true)](https://github.com/simonpok)
+
+</div>
