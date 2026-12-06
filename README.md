@@ -47,10 +47,10 @@
 
 ---
 
-### 🌌 Engineering Momentum
+### 🌌 Milestones & Trophies
 
 <div align="center">
 
-[![Simon's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=simonpok&bg_color=0d1117&color=a78bfa&line=8b5cf6&point=f4d421&area=true&hide_border=true)](https://github.com/simonpok)
+[![trophy](https://github-profile-trophy.vercel.app/?username=simonpok&theme=onedark&no-frame=true&no-bg=true&margin-w=12&row=1&column=6)](https://github.com/simonpok)
 
 </div>
