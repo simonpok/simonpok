@@ -18,8 +18,6 @@
 - ⚙️ **Growth Systems & Automation:** I develop internal web tools, custom workflows, and **AI agents** using **n8n** and modern LLM APIs so our marketing and sales operations scale cleanly without manual bottlenecks.
 - 🪷 **Guiding Philosophy:** I believe good technology should feel clear, intentional, and grounded in timeless wisdom.
 
-> **तत्त्वमसि (Tat Tvam Asi):** *"You are That."*  
-> *Your innermost self (Atman) is one and the same with the infinite, universal reality (Brahman).*
 
 ---
 
