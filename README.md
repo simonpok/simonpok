@@ -14,7 +14,7 @@
 
 ### 🧭 About Me
 
-- 🏛️ **Strategy Meets Execution:** I lead marketing as **CIO** at **[Core Walkers](https://corewalkers.com)** and our in-house Vedic astrology platform, **[Astro Parasar](https://astroparasar.com)**. Instead of keeping strategy separate from execution, I design the sales and marketing playbooks and then build the underlying software systems to run them.
+- 🏛️ **Strategy Meets Execution:** I lead team as **CIO (Chief Innovation Officer)** at **[Core Walkers](https://corewalkers.com)** and our in-house Vedic astrology platform, **[Astro Parasar](https://astroparasar.com)**. Instead of keeping strategy separate from execution, I design the sales and marketing playbooks and then build the underlying software systems to run them.
 - ⚙️ **Growth Systems & Automation:** I develop internal web tools, custom workflows, and **AI agents** using **n8n** and modern LLM APIs so our marketing and sales operations scale cleanly without manual bottlenecks.
 - 🪷 **Guiding Philosophy:** I believe good technology should feel clear, intentional, and grounded in timeless wisdom.
 
